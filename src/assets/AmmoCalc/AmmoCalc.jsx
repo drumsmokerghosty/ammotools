@@ -74,6 +74,10 @@ const Tabs = ({ selectedAmmo, setSelectedAmmo }) => (
     </div>
 );
 
+function setUsername(username) {
+    console.log(username);
+}
+
 const ToolBody = ({
                       selectedAmmo,
                       activeTab,
